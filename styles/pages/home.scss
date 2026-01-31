@@ -1,0 +1,39 @@
+.home-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  .description {
+    font-size: 14px;
+    color: #6b7280;
+    max-width: 720px;
+  }
+
+  .home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .home-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    .card-title {
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    .card-value {
+      font-size: 28px;
+      font-weight: 600;
+      color: #0c2356;
+    }
+  }
+}
